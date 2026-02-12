@@ -1,0 +1,18 @@
+name = "elio-api"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+workers_dev = true
+
+# Custom domain (automatically creates DNS record)
+[[routes]]
+pattern = "api.elio.love/*"
+zone_name = "elio.love"
+
+# D1 Database for storing feedback (using inebra-db)
+[[d1_databases]]
+binding = "DB"
+database_name = "inebra-db"
+database_id = "82100a72-504c-4e78-93d3-2c6c19f194d3"
+
+[vars]
+ENVIRONMENT = "production"

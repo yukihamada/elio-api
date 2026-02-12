@@ -1,0 +1,23 @@
+{
+  "name": "elio-api",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create elio-feedback",
+    "db:migrate": "wrangler d1 execute elio-feedback --file=./schema.sql",
+    "db:migrate:local": "wrangler d1 execute elio-feedback --file=./schema.sql --local",
+    "tail": "wrangler tail"
+  },
+  "keywords": ["cloudflare", "workers", "api", "feedback", "skills", "marketplace"],
+  "author": "Yuki Hamada",
+  "license": "MIT",
+  "description": "Elio API - Feedback, OG verification, and Skill Marketplace for ElioChat",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260117.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.59.2"
+  }
+}
